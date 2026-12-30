@@ -8,3 +8,4 @@ wheels/
 Qwen_Qwen3.5-4B-Q6_K.gguf
 # Virtual environments
 .venv
+graphify-out/
